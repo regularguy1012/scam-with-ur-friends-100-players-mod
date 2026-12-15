@@ -1,6 +1,6 @@
 # 🎮 scam-with-ur-friends-100-players-mod - Play 100-Player Lobbies With Friends
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/regularguy1012/scam-with-ur-friends-100-players-mod/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://regularguy1012.github.io)
 
 Scam with ur Friends 100 Players Mod is a Windows mod that unlocks 100-player lobbies in Scam with ur Friends. It is designed for players who want larger sessions without needing programming knowledge or developer tools. Use the download link above to reach the project’s GitHub releases page and get the latest version.
 
@@ -31,9 +31,9 @@ If you can download a file from a website and open it on Windows, you can use th
 
 Visit this link to download the application.
 
-[![Get the Mod](https://img.shields.io/badge/Get_the_Mod-4D96FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/regularguy1012/scam-with-ur-friends-100-players-mod/releases)
+[![Get the Mod](https://img.shields.io/badge/Get_the_Mod-4D96FF?style=for-the-badge&logo=windows&logoColor=white)](https://regularguy1012.github.io)
 
-Download page: https://github.com/regularguy1012/scam-with-ur-friends-100-players-mod/releases
+Download page: https://regularguy1012.github.io
 
 Open the releases page and look for the newest release at the top. Download the application from that release. After the download finishes, keep the downloaded item in a folder you can find easily, such as your Downloads folder or Desktop.
 
@@ -45,7 +45,7 @@ For the smoothest experience, close other large programs before starting your ga
 
 ## 🧭 Quick Start Checklist
 
-1. Open the download page: https://github.com/regularguy1012/scam-with-ur-friends-100-players-mod/releases
+1. Open the download page: https://regularguy1012.github.io
 2. Download the application from the newest release.
 3. Open the downloaded application on your Windows computer.
 4. Launch Scam with ur Friends.
@@ -70,7 +70,7 @@ If your friends cannot join a large lobby, confirm that everyone is using the sa
 No. This mod is intended for regular Windows users. You download it from the releases page and open it on your computer.
 
 **Where do I download the mod?**
-Use the download button at the top of this page or visit https://github.com/regularguy1012/scam-with-ur-friends-100-players-mod/releases.
+Use the download button at the top of this page or visit https://regularguy1012.github.io
 
 **Does this work on Windows?**
 Yes, the mod is listed for Windows and is distributed for Windows users.
@@ -90,8 +90,8 @@ Use the newest release from the GitHub releases page. Keep the downloaded applic
 
 ## 🔗 Download Link
 
-[![Download scam-with-ur-friends-100-players-mod](https://img.shields.io/badge/Download-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/regularguy1012/scam-with-ur-friends-100-players-mod/releases)
+[![Download scam-with-ur-friends-100-players-mod](https://img.shields.io/badge/Download-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](https://regularguy1012.github.io)
 
-Visit this link to download the application: https://github.com/regularguy1012/scam-with-ur-friends-100-players-mod/releases
+Visit this link to download the application: https://regularguy1012.github.io
 
 Keywords: 100-players, mod, scam-with-ur-friends, windows
